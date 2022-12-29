@@ -13,4 +13,5 @@ to the first level of brackets above
 ```json
 "Installed" : true,
 ```
-And change "Installed": true to false.
+and change "Installed": true to false.  
+In this way, the engine will regard this plug-in as a built-in plug-in.

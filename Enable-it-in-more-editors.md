@@ -10,5 +10,3 @@ For example, the WidgetBlueprint cannot be found through the above methods.
 ![image](https://user-images.githubusercontent.com/49013103/209868149-035f14b4-6b1d-4ce2-b0ee-798e94187246.png)
 
 Open the Output log window and search for "LogGraphFormatter: AssetEditorOpened" find the last name and add it to the "Supported Asset Types" list under "Editor Preferences/Graph Formatter".
-
-I will slightly reduce the speed of opening 

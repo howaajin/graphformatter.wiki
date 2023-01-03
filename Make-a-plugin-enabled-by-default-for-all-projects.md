@@ -4,6 +4,7 @@ For marketplace plugins, this file can be found under
 C:\Program Files\Epic Games\UE_[Version num.]\Engine\Plugins\Marketplace\[Plugin name]
 ```
 
+For example, the description file of GraphFormatter is _**GraphFormatter.uplugin**_ in the project root directory.  
 This is a json file that can be opened with any text editor.  
 Add this code
 ```json

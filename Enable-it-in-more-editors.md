@@ -1,4 +1,4 @@
-The tested editors are already enabled by default. If you want to support more editors, please turn on "Auto Detect Graph Editor" under "Editor Preferences/Graph Formatter" settings. When you first open the editor you want to enable, if it can find the "SGraphEditor", it will be automatically added to the "Supported Asset Types" list and will be enabled when you open it for the second time. The auto detect operation will slightly slow down the speed of opening editor, please disable it when you don't need it.
+The tested editors are already enabled by default. If you want to support more editors, please turn on "Auto Detect Graph Editor" under "Editor Preferences/Graph Formatter" settings. When you open AssetEditor for the first time, it will search for "SGraphEditor". If found, it will add widgets to the Toolbar and enable shortcuts. The auto detect operation will slightly slow down the speed of opening editor, please disable it when you don't need it.
 
 ![image](https://user-images.githubusercontent.com/49013103/209867457-24047d1b-0705-40fc-a666-4a648c38c0da.png)
 
